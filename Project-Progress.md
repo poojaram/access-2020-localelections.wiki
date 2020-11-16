@@ -10,8 +10,8 @@ _Created 10/30/2020_
 1. Candidate ID: 5 digit
 2. Person ID: 6 digit
 3. Candidate First Name
-4. Candidate Last Name
-_(Data points extracted from the axe report)_
+4. Candidate Last Name \
+_(Data points extracted from the axe report)_\
 5. Website Violation #
 6. Description
 7. Help
