@@ -16,3 +16,5 @@
 ***
 
 **The resulting dataset from running the script on the sample candidate data can be found [here.](https://github.com/poojaram/access-2020-localelections/blob/main/localcandidate_website_violations.csv)** 
+
+### [Project Progress](https://github.com/poojaram/access-2020-localelections/wiki/Project-Progress)
