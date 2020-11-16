@@ -12,8 +12,14 @@
 |  10 	|  Id 	|  axe_report.json 	|   	|
 |  11 	|  Impact 	|  axe_report.json 	|   	|
 |  12 	|  Tags 	|  axe_report.json 	|   	|
-|   	|   	|   	|   	|
-|   	|   	|   	|   	|
-|   	|   	|   	|   	|
-|   	|   	|   	|   	|
-|   	|   	|   	|   	|
+|  13 	|  Stage 	|  localcandidate.csv 	|   	|
+|  14 	|  Election District 	|  localcandidate.csv 	|   	|
+|  15 	|  Election District Type 	|  localcandidate.csv 	|   	|
+|  16 	|  State 	| localcandidate.csv  	|   	|
+|  17 	|  Office Level 	|  localcandidate.csv  	|   	|
+|  18 	|  Office Branch 	|  localcandidate.csv 	|   	|
+|  19 	|  Office Name 	| localcandidate.csv  	|   	|
+|  20 	|  District Name 	|  localcandidate.csv 	|   	|
+|  21 	|  District Type 	|  localcandidate.csv 	|   	|
+|  22 	|  Party Affiliations 	|  localcandidate.csv 	|   	|
+|  23 	|  Candidacy Status 	|  localcandidate.csv 	|   	|
