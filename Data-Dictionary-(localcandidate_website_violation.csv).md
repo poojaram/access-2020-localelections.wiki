@@ -1,4 +1,4 @@
-|**#** 	| **Column Name**  	| **Source**  	| **Description**  	|
+|**S.No.** 	| **Column Name**  	| **Source**  	| **Description**  	|
 |---	|---	|---	|---	|
 |  1 	|  Candidate ID 	|   localcandidate.csv	|   	|
 |  2	|  Person ID 	|  localcandidate.csv 	|   	|
